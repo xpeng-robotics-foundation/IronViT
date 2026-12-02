@@ -20,7 +20,7 @@ backbone for multi-task perception and as the vision tower of a VLM.
 
 Part of the [IronViT](https://github.com/xpeng-robotics-foundation/IronViT) family.
 
-[ :scroll: [`Paper`](https://arxiv.org/abs/2609.29252)] [ :globe_with_meridians: [`Project page`](https://xpeng-robotics.github.io/iron-fm/?model=vit)] [ 🤗 [`Hybrid-400M`](https://huggingface.co/IRONVIT/IronViT-Hybrid-400M)]
+[ 📜 [`Paper`](https://arxiv.org/abs/2609.29252)] [ 🌐 [`Project page`](https://xpeng-robotics.github.io/iron-fm/?model=vit)] [ 🤗 [`Hybrid-400M`](https://huggingface.co/IRONVIT/IronViT-Hybrid-400M)]
 
 ## Usage
 

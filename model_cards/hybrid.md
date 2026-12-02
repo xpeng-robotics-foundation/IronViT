@@ -25,7 +25,7 @@ produced [IronViT-Softmax-400M](https://huggingface.co/IRONVIT/IronViT-Softmax-4
 
 Part of the [IronViT](https://github.com/xpeng-robotics-foundation/IronViT) family.
 
-[ :scroll: [`Paper`](https://arxiv.org/abs/2609.29252)] [ :globe_with_meridians: [`Project page`](https://xpeng-robotics.github.io/iron-fm/?model=vit)] [ 🤗 [`Softmax-400M`](https://huggingface.co/IRONVIT/IronViT-Softmax-400M)]
+[ 📜 [`Paper`](https://arxiv.org/abs/2609.29252)] [ 🌐 [`Project page`](https://xpeng-robotics.github.io/iron-fm/?model=vit)] [ 🤗 [`Softmax-400M`](https://huggingface.co/IRONVIT/IronViT-Softmax-400M)]
 
 ## Usage
 
